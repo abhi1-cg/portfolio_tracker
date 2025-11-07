@@ -1,0 +1,62 @@
+💹 Python Dynamic Portfolio Tracker
+
+A simple, interactive **Python-based stock tracker** that allows users to input their favorite stock symbols and view **real-time prices, day changes, and percentage movements** directly in the terminal — powered by the **Yahoo Finance API**.
+
+---
+
+Features
+
+- Fetches **live stock data** (price, change, % change)
+- Option to **auto-refresh** every 30 seconds
+- Lets users **enter any stock tickers dynamically**
+- Clean console output for quick analysis
+- Built using **Python + pandas + yfinance**
+
+---
+
+Tech Stack
+
+| Component | Technology Used |
+|------------|----------------|
+| Programming | Python 3.12+ |
+| Data Source | Yahoo Finance API (`yfinance`) |
+| Libraries | pandas, yfinance, time |
+
+---
+
+Setup Instructions
+
+1️.Clone the Repository
+```bash
+git clone https://github.com/<your-username>/portfolio_tracker.git
+cd portfolio_tracker
+
+2️.Install Required Packages
+Create a virtual environment (optional but recommended):
+python -m venv venv
+venv\Scripts\activate   # (Windows)
+
+
+Then install dependencies:
+pip install -r requirements.txt
+Or manually:
+pip install yfinance pandas
+
+3️.Run the Project
+python app.py
+
+4️.Example Interaction
+Welcome to the Dynamic Stock Tracker!
+Enter stock tickers separated by commas (e.g., AAPL, TSLA, MSFT)
+
+Enter stock symbols: AAPL, TSLA, NVDA
+
+Stock Performance:
+
+Symbol  Current Price  Change ($)  Change (%)
+AAPL         189.54         0.32         0.17
+TSLA         245.91        -1.12        -0.45
+NVDA         961.88         5.41         0.57
+
+Would you like to refresh this data periodically?
+Type 'y' to refresh every 30s, or press Enter to skip.
